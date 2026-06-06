@@ -112,45 +112,6 @@ Several job roles experienced significantly higher attrition rates than the orga
 - Insight Generation
 - Data Storytelling
 
----
-
-## 📷 Dashboard Screenshots
-
-### Executive Dashboard
-![Executive Dashboard](Screenshots/Overview.png)
-
-### Attrition Analysis Dashboard
-![Attrition Analysis](Screenshots/Attrition_Analysis.png)
-
-### Employee Demographics Dashboard
-![Demographics Dashboard](Screenshots/Demographics.png)
-
----
-
-## 📂 Repository Structure
-
-HR-Attrition-Analytics/
-
-├── HR_Attrition_Analytics.pbix
-
-├── HR_Employee_Data.csv
-
-├── README.md
-
-├── Screenshots/
-
-│ ├── Overview.png
-
-│ ├── Attrition_Analysis.png
-
-│ └── Demographics.png
-
-└── Documentation/
-
-└── Project_Summary.pdf
-
----
-
 ## 🚀 Project Outcome
 
 This dashboard provides a centralized analytical view of employee attrition and workforce trends, helping HR teams make informed decisions related to employee retention, workforce planning, and organizational performance improvement.
